@@ -1,0 +1,10 @@
+{
+  "dependencies": [
+    {"ecosystem":"fictional","package":"imagine-reports","version":"1.9.0","scope":"runtime"},
+    {"ecosystem":"fictional","package":"imagine-reports","version":"1.10.0","scope":"development"},
+    {"ecosystem":"fictional","package":"imagine-invoice","version":"2.0.0","scope":"development"},
+    {"ecosystem":"fictional","package":"imagine-metrics","version":"2.0.1","scope":"runtime"},
+    {"ecosystem":"fictional","package":"imagine-parser","version":"0.5.0-beta","scope":"runtime"},
+    {"ecosystem":"fictional","package":"imagine-unknown","version":"1.0.0","scope":"runtime"}
+  ]
+}

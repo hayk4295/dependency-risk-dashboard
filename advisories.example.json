@@ -1,0 +1,13 @@
+{
+  "coverage": [
+    {"ecosystem":"fictional","package":"imagine-reports","status":"checked","advisories":[
+      {"id":"lab-001","severity":"high","introduced":"1.5.0","fixed":"1.10.0"},
+      {"id":"lab-002","severity":"medium","introduced":"1.0.0","fixed":"1.9.1"}
+    ]},
+    {"ecosystem":"fictional","package":"imagine-invoice","status":"checked","advisories":[
+      {"id":"lab-003","severity":"medium","introduced":"2.0.0","fixed":"2.2.0"}
+    ]},
+    {"ecosystem":"fictional","package":"imagine-metrics","status":"unavailable"},
+    {"ecosystem":"fictional","package":"imagine-parser","status":"checked","advisories":[]}
+  ]
+}
